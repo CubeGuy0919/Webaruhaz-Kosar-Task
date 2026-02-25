@@ -3,7 +3,7 @@
 <head>
 </head>
 	<meta charset="UTF8">
-	<title></title>
+	<title>Webáruház Kosár</title>
 	<link rel="stylesheet" href="stilus.css">
 <body>
 	<div ID="kinalat">
@@ -13,8 +13,24 @@
 				<th>Termék képe</th>
 			</tr>
 			<tr>
-				<td class="termekek">Kingston Hyper Predator 16GB (4x4GB) DDR4 3200MHz HX432C16PB3K4/16</td>
-				<td><img src="RAM.jpg" class="kiskep"></td>
+				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Kingston Hyper Predator 16GB (4x4GB) DDR4 3200MHz HX432C16PB3K4/16</td>
+				<td><img src="RAM.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+			</tr>
+			<tr>
+				<td class="termekek" onclick="kivalaszt(this.innerHTML)">LG 27MP59G-P Monitor</td>
+				<td><img src="monitor.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+			</tr>
+			<tr>
+				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Western Digital Red 3.5" 2TB 5400rpm 64MB SATA3 WD20EFRX</td>
+				<td><img src="HDD.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+			</tr>
+			<tr>
+				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Samsung 970 EVO 500GB M.2 PCIe MZ-V7E500BW</td>
+				<td><img src="SSD.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+			</tr>
+			<tr>
+				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Chieftec 500W (GPS-500A8)</td>
+				<td><img src="tap.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
 			</tr>
 		</table>	
 	</div>
@@ -26,5 +42,7 @@
 	<div ID="kosar">
 		<h2>Kosár tartalma:</h2>
 	</div>	
+	
+	<script src="kod.js"></script>
 </body>
 </html>
