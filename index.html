@@ -11,26 +11,38 @@
 			<tr>
 				<th>Termék megnevezése</th>
 				<th>Termék képe</th>
+				<th>Mennyiség</th>
+				<th>Ár</th>
 			</tr>
 			<tr>
-				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Kingston Hyper Predator 16GB (4x4GB) DDR4 3200MHz HX432C16PB3K4/16</td>
+				<td class="termekek">Kingston Hyper Predator 16GB (4x4GB) DDR4 3200MHz HX432C16PB3K4/16</td>
 				<td><img src="RAM.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+				<td><input type="number" name="quantity" id="quantityRam" value="0" min="1" max="99" onchange="UpdateProductPriceAndSumPrice(this.value, this.id)"></td>
+				<td id="textProductQuantity-quantityRam">0</td>
 			</tr>
 			<tr>
-				<td class="termekek" onclick="kivalaszt(this.innerHTML)">LG 27MP59G-P Monitor</td>
+				<td class="termekek">LG 27MP59G-P Monitor</td>
 				<td><img src="monitor.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+				<td><input type="number" name="quantity" id="quantityMonitor" value="0" min="1" max="99" onchange="UpdateProductPriceAndSumPrice(this.value, this.id)"></td>
+				<td id="textProductQuantity-quantityMonitor">0</td>
 			</tr>
 			<tr>
-				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Western Digital Red 3.5" 2TB 5400rpm 64MB SATA3 WD20EFRX</td>
+				<td class="termekek">Western Digital Red 3.5" 2TB 5400rpm 64MB SATA3 WD20EFRX</td>
 				<td><img src="HDD.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+				<td><input type="number" name="quantity" id="quantityHDD" value="0" min="1" max="99" onchange="UpdateProductPriceAndSumPrice(this.value, this.id)"></td>
+				<td id="textProductQuantity-quantityHDD">0</td>
 			</tr>
 			<tr>
-				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Samsung 970 EVO 500GB M.2 PCIe MZ-V7E500BW</td>
+				<td class="termekek">Samsung 970 EVO 500GB M.2 PCIe MZ-V7E500BW</td>
 				<td><img src="SSD.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+				<td><input type="number" name="quantity" id="quantitySSD" value="0" min="1" max="99" onchange="UpdateProductPriceAndSumPrice(this.value, this.id)"></td>
+				<td id="textProductQuantity-quantitySSD">0</td>
 			</tr>
 			<tr>
-				<td class="termekek" onclick="kivalaszt(this.innerHTML)">Chieftec 500W (GPS-500A8)</td>
+				<td class="termekek">Chieftec 500W (GPS-500A8)</td>
 				<td><img src="tap.jpg" class="kiskep" onmouseover="nagyitKep(this.src)" onmouseleave="visszaKep()"></td>
+				<td><input type="number" name="quantity" id="quantitytap" value="0" min="1" max="99" onchange="UpdateProductPriceAndSumPrice(this.value, this.id)"></td>
+				<td id="textProductQuantity-quantitytap">0</td>
 			</tr>
 		</table>	
 	</div>
@@ -40,7 +52,7 @@
 	</div>
 
 	<div ID="kosar">
-		<h2>Kosár tartalma:</h2>
+		<h2>Kosár tartalma: <span id="sumPrice">0</span> Ft</h2>
 	</div>	
 	
 	<script src="kod.js"></script>
